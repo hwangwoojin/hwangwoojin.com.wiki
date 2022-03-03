@@ -1,0 +1,16 @@
+{
+    "apps": [
+        {
+            "name" : "hwangwoojin.com",
+	    "script" : "npm",
+	    "args" : "run start",
+	    "watch" : "false",
+	    "cwd" : "/home/ec2-user/hwangwoojin.com",
+	    "out_file" : "/home/ec2-user/hooker.out.log",
+	    "err_file" : "/home/ec2-user/hooker.err.log",
+	    "merge_logs" : true,
+	    "instances" : 1,
+	    "exec_mode" : "cluster"
+	}
+    ]
+}
